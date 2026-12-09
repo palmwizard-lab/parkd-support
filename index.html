@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PARKD: Find My Car. Support and Privacy</title>
+<meta name="description" content="Support, FAQ and privacy policy for PARKD: Find My Car, the iPhone app that remembers where you parked.">
+<link href="https://fonts.googleapis.com/css2?family=Righteous&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#F6EBD3;--teal:#124E5A;--teal2:#2E6F7A;--mustard:#F2B63A;--orange:#E8622B;--green:#2FA66A;--white:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--teal);font-family:Nunito,system-ui,sans-serif;font-weight:500;line-height:1.55}
+  .wrap{max-width:760px;margin:0 auto;padding:40px 22px 80px}
+  header{display:flex;align-items:center;gap:14px;margin-bottom:34px}
+  .badge{width:56px;height:56px;border-radius:16px;background:var(--teal);color:var(--cream);font-family:Righteous;font-size:34px;display:grid;place-items:center;border:4px solid var(--mustard)}
+  .wordmark{font-family:Righteous;font-size:34px;letter-spacing:.5px}
+  .wordmark small{display:block;font-family:Nunito;font-weight:700;font-size:14px;color:var(--teal2);letter-spacing:0}
+  h1{font-family:Righteous;font-weight:400;font-size:44px;line-height:1.05;margin:0 0 10px}
+  h2{font-family:Righteous;font-weight:400;font-size:26px;margin:44px 0 12px;color:var(--orange)}
+  h3{font-size:17px;font-weight:800;margin:22px 0 6px}
+  p,li{font-size:16px}
+  .lead{font-size:19px;color:var(--teal2)}
+  .card{background:var(--white);border:3px solid var(--teal);border-radius:18px;padding:20px 22px;margin:16px 0}
+  .pill{display:inline-block;background:var(--green);color:#fff;font-weight:800;border-radius:999px;padding:6px 14px;font-size:14px;margin-right:8px}
+  a{color:var(--teal);font-weight:800}
+  .btn{display:inline-block;background:var(--mustard);border:3px solid var(--teal);border-radius:999px;padding:12px 22px;text-decoration:none;font-weight:800;box-shadow:0 4px 0 var(--teal)}
+  nav a{margin-right:18px;font-size:15px}
+  footer{margin-top:60px;font-size:13px;color:var(--teal2)}
+  table{width:100%;border-collapse:collapse;font-size:15px}
+  td,th{text-align:left;padding:8px 6px;border-bottom:1px solid #e8dcc0;vertical-align:top}
+  th{font-weight:800}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="badge">P</div>
+    <div class="wordmark">PARKD<small>Find My Car</small></div>
+  </header>
+
+  <h1>Where did I park?</h1>
+  <p class="lead">PARKD remembers so you don't have to. Snap your spot, pick the level, get a nudge an hour later. This page has support, answers to common questions, and the privacy policy.</p>
+  <nav><a href="#support">Support</a><a href="#faq">FAQ</a><a href="#privacy">Privacy policy</a><a href="#terms">Subscriptions</a></nav>
+
+  <h2 id="support">Support</h2>
+  <div class="card">
+    <p>Email <a href="mailto:palmwizard@gmail.com?subject=PARKD%20support">palmwizard@gmail.com</a> and include your iPhone model and iOS version. Replies usually within one working day (Dubai time, GMT+4).</p>
+    <a class="btn" href="mailto:palmwizard@gmail.com?subject=PARKD%20support">Email support</a>
+  </div>
+
+  <h2 id="faq">Common questions</h2>
+
+  <h3>How does PARKD know I've parked?</h3>
+  <p>Three ways, all optional. 1) You tap the big green button yourself. 2) With CarPlay, a one-time Shortcut automation prompts you the moment your car disconnects. 3) With location set to Always, PARKD notices when you arrive at a car park you've saved before, or stop driving and start walking, and asks if you want to snap your spot.</p>
+
+  <h3>Setting up the CarPlay prompt</h3>
+  <div class="card">
+    <ol>
+      <li>Open the Shortcuts app, go to Automation, tap +.</li>
+      <li>Choose CarPlay, tick "Is Disconnected", tap Next.</li>
+      <li>Choose New Blank Automation, add the action "Prompt to snap my spot" (search PARKD).</li>
+      <li>Turn off "Ask Before Running". Done.</li>
+    </ol>
+    <p>Apple only lets apps react to CarPlay through Shortcuts, which is why this is a manual step. Settings inside PARKD has a button that opens the right screen.</p>
+  </div>
+
+  <h3>The reminder didn't arrive</h3>
+  <p>Check iOS Settings, Notifications, PARKD is allowed. Then in PARKD, tap the gear and check "Parking reminders" is on and the default reminder isn't set to Off. Focus modes and Do Not Disturb can also hold notifications.</p>
+
+  <h3>I don't see it in the Dynamic Island or on the Lock Screen</h3>
+  <p>Live Activities need to be allowed in iOS Settings, PARKD, and the phone must be an iPhone 14 Pro or later for the Dynamic Island. Lock Screen works on all iPhones running iOS 17 or later.</p>
+
+  <h3>The venue name is wrong</h3>
+  <p>The name comes from Apple Maps based on your GPS position when you saved. Underground car parks can give a weak fix. Your photo and level are what you'll use to find the car, the name is just a label.</p>
+
+  <h3>How do I turn off the automatic prompts?</h3>
+  <p>Tap the gear on the home screen and switch off "Nudge me when I've parked". You can also set Location to "While Using" in iOS Settings, which stops all background detection.</p>
+
+  <h3>Past spots</h3>
+  <p>PARKD keeps your last five spots. Older ones are deleted automatically, photos included.</p>
+
+  <h2 id="terms">Subscriptions and pricing</h2>
+  <div class="card">
+    <p><span class="pill">3-day free trial</span> Your first save is free, no trial needed. From the second save PARKD asks you to start a plan.</p>
+    <table>
+      <tr><th>Plan</th><th>Price</th><th>Notes</th></tr>
+      <tr><td>Yearly</td><td>USD 14.99 / year</td><td>3-day free trial, then auto-renews. Save 37%.</td></tr>
+      <tr><td>Monthly</td><td>USD 1.99 / month</td><td>3-day free trial, then auto-renews.</td></tr>
+      <tr><td>Lifetime</td><td>USD 24.99 once</td><td>No subscription, no renewal.</td></tr>
+    </table>
+    <p>Prices are set in US dollars and shown in your local currency by the App Store. Subscriptions are billed through your Apple ID and renew automatically unless cancelled at least 24 hours before the end of the current period. Manage or cancel any time in iOS Settings, Apple ID, Subscriptions. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+  </div>
+
+  <h2 id="privacy">Privacy policy</h2>
+  <p><strong>Short version: PARKD collects nothing.</strong> There is no account, no analytics, no advertising and no server. Everything stays on your iPhone.</p>
+
+  <h3>What the app uses, and why</h3>
+  <table>
+    <tr><th>Data</th><th>Used for</th><th>Where it goes</th></tr>
+    <tr><td>Photos you take in the app</td><td>Showing you your parking spot</td><td>Stored only on your device, deleted after your five most recent spots</td></tr>
+    <tr><td>Location</td><td>Dropping the pin, naming the venue, and (if you allow Always) noticing when you've parked</td><td>Stored only on your device. Venue names are looked up through Apple Maps on the device</td></tr>
+    <tr><td>Motion activity</td><td>Telling driving from walking for the automatic prompt</td><td>Processed on the device, never stored</td></tr>
+    <tr><td>Notifications</td><td>Your parking reminder and the prompt to snap a spot</td><td>Scheduled locally on your device</td></tr>
+    <tr><td>Purchases</td><td>Unlocking PARKD</td><td>Handled entirely by Apple. PARKD sees only whether a plan is active</td></tr>
+  </table>
+
+  <h3>What PARKD does not do</h3>
+  <ul>
+    <li>No personal data is collected, transmitted, sold or shared with anyone.</li>
+    <li>No third-party SDKs, trackers or analytics are included.</li>
+    <li>No data leaves your phone except the App Store purchase itself, which is between you and Apple.</li>
+  </ul>
+
+  <h3>Your choices</h3>
+  <p>Every permission is optional and can be changed any time in iOS Settings. Deleting the app deletes all of its data. Because nothing is stored elsewhere, there is nothing for us to delete on your behalf.</p>
+
+  <h3>Children</h3>
+  <p>PARKD is not directed at children under 13 and collects no information from anyone.</p>
+
+  <h3>Changes</h3>
+  <p>If this policy changes, the new version will be posted here with the date below.</p>
+
+  <footer>
+    <p>PARKD: Find My Car is published by James Hatton, Dubai, United Arab Emirates. Policy effective 8 December 2026.</p>
+  </footer>
+</div>
+</body>
+</html>
